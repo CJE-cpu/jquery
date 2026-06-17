@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Slick Playground</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" type="text/css" href="./slick/slick.css">
+  <link rel="stylesheet" type="text/css" href="./slick/slick-theme.css">
+  <style type="text/css">
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    .slider {
+        width: 80%;
+        height: 90%;
+        margin: 100px auto;
+    }
+
+    .slick-slide {
+        width: 400px;
+        height: 300px;
+        margin: 0px 20px;
+        overflow: hidden;
+    }
+
+    .slick-slide img {
+      object-fit: cover;
+    }
+
+    .slick-prev,
+    .slick-next{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        color: rgba(255, 255, 255, 0.6);
+        background-color: rgba(0, 0, 0, 0.3);
+        z-index: 100;
+        opacity: 1;
+        border: 2px solid rgba(255, 255, 255, 0.6);
+    }
+    .slick-prev{
+        left:50px;
+    }
+    .slick-next{
+        right: 50px;
+    }
+
+    .slick-prev:before,
+    .slick-next:before {
+        color: rgba(255, 255, 255, 0.6);
+        opacity: 1;
+    }
+
+    .slick-prev:hover,
+    .slick-prev:focus,
+    .slick-next:hover,
+    .slick-next:focus
+{
+    color: rgba(255, 255, 255, 0.6);
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 1;
+}
+    .slick-slide {
+      transition: all ease-in-out .3s;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <section class="regular slider">
+    <div>
+      <img src="./img/레이븐.png">
+    </div>
+    <div>
+      <img src="./img/시트러스.png">
+    </div>
+    <div>
+      <img src="./img/자스민.png">
+    </div>
+    <div>
+      <img src="./img/탠저린.png">
+    </div>
+    <div>
+      <img src="./img/퓨전.png">
+    </div>
+    <div>
+      <img src="./img/허벌.png">
+    </div>
+  </section>
+
+
+  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+  <script src="./slick/slick.js" type="text/javascript" charset="utf-8"></script>
+  <script type="text/javascript">
+    $(function() {
+      $(".regular").slick({
+        infinite: true, // 무한반복
+        slidesToShow: 3, // 보여주는 이미지 수
+        slidesToScroll: 1, // 한번에 이동할 횟수
+        centerPadding: "0px", // 좌우 보이게
+        draggable: true, // 드래그 / 터치 가능 유무
+        touchMove: true, // 드래그 스와이프
+        touchThreshold: 50 // 터치 이동
+      });
+    });
+
+</script>
+
+</body>
+</html>
